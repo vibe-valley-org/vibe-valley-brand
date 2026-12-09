@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" width="1600" height="600" role="img" aria-labelledby="t d">
+  <title id="t">Vibe Valley, concept de logo</title>
+  <desc id="d">Piste de travail : badge low-poly avec montagnes, soleil et skyline, accompagné du wordmark VIBE VALLEY.</desc>
+
+  <!-- Badge -->
+  <rect x="60" y="90" width="420" height="420" rx="76" fill="#0B1026" stroke="#2A3352" stroke-width="4"/>
+  <circle cx="370" cy="190" r="46" fill="#FFC53D"/>
+  <path d="M 90 430 L 210 250 L 330 430 Z" fill="#7C4DFF"/>
+  <path d="M 220 430 L 320 300 L 420 430 Z" fill="#00D9C0"/>
+  <path d="M 90 430 L 170 350 L 250 430 Z" fill="#C6FF00"/>
+  <rect x="90" y="430" width="360" height="8" fill="#2A3352"/>
+
+  <!-- Skyline -->
+  <rect x="130" y="378" width="30" height="52" fill="#F4F1EA"/>
+  <rect x="165" y="356" width="26" height="74" fill="#F4F1EA"/>
+  <rect x="196" y="392" width="34" height="38" fill="#F4F1EA"/>
+  <rect x="300" y="368" width="28" height="62" fill="#F4F1EA"/>
+  <rect x="333" y="392" width="24" height="38" fill="#F4F1EA"/>
+
+  <!-- Fenêtres -->
+  <rect x="137" y="390" width="6" height="6" fill="#C6FF00"/>
+  <rect x="149" y="390" width="6" height="6" fill="#C6FF00"/>
+  <rect x="137" y="404" width="6" height="6" fill="#C6FF00"/>
+  <rect x="171" y="368" width="6" height="6" fill="#C6FF00"/>
+  <rect x="171" y="382" width="6" height="6" fill="#C6FF00"/>
+  <rect x="203" y="402" width="6" height="6" fill="#C6FF00"/>
+  <rect x="215" y="402" width="6" height="6" fill="#C6FF00"/>
+  <rect x="307" y="380" width="6" height="6" fill="#C6FF00"/>
+  <rect x="307" y="394" width="6" height="6" fill="#C6FF00"/>
+
+  <!-- Wordmark -->
+  <text x="560" y="300" font-family="Bricolage Grotesque, Arial Black, Helvetica, sans-serif" font-size="170" font-weight="800" letter-spacing="-6" fill="#F4F1EA"><tspan fill="#7C4DFF">V</tspan>IBE</text>
+  <text x="560" y="455" font-family="Bricolage Grotesque, Arial Black, Helvetica, sans-serif" font-size="170" font-weight="800" letter-spacing="-6" fill="#F4F1EA">VALLEY</text>
+  <circle cx="1385" cy="420" r="16" fill="#C6FF00"/>
+
+  <!-- Tagline -->
+  <text x="566" y="525" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="8" fill="#9CA3AF">SLOP IT. SHIP IT. SCALE IT.</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 380" width="1600" height="380" role="img" aria-labelledby="t d">
+  <title id="t">Palette Vibe Valley</title>
+  <desc id="d">Huit couleurs de marque avec leurs codes hexadécimaux.</desc>
+  <rect width="1600" height="380" fill="#F4F1EA"/>
+
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <!-- Ink -->
+    <rect x="40" y="50" width="170" height="180" rx="16" fill="#0B1026"/>
+    <text x="40" y="272" font-size="24" font-weight="700" fill="#0B1026">Ink</text>
+    <text x="40" y="302" font-size="18" fill="#6B7280">#0B1026</text>
+
+    <!-- Cloud -->
+    <rect x="232" y="50" width="170" height="180" rx="16" fill="#F4F1EA" stroke="#D8D3C6" stroke-width="2"/>
+    <text x="232" y="272" font-size="24" font-weight="700" fill="#0B1026">Cloud</text>
+    <text x="232" y="302" font-size="18" fill="#6B7280">#F4F1EA</text>
+
+    <!-- Purple -->
+    <rect x="424" y="50" width="170" height="180" rx="16" fill="#7C4DFF"/>
+    <text x="424" y="272" font-size="24" font-weight="700" fill="#0B1026">Vibe Purple</text>
+    <text x="424" y="302" font-size="18" fill="#6B7280">#7C4DFF</text>
+
+    <!-- Lime -->
+    <rect x="616" y="50" width="170" height="180" rx="16" fill="#C6FF00"/>
+    <text x="616" y="272" font-size="24" font-weight="700" fill="#0B1026">Slop Lime</text>
+    <text x="616" y="302" font-size="18" fill="#6B7280">#C6FF00</text>
+
+    <!-- Coral -->
+    <rect x="808" y="50" width="170" height="180" rx="16" fill="#FF6B6B"/>
+    <text x="808" y="272" font-size="24" font-weight="700" fill="#0B1026">Hype Coral</text>
+    <text x="808" y="302" font-size="18" fill="#6B7280">#FF6B6B</text>
+
+    <!-- Teal -->
+    <rect x="1000" y="50" width="170" height="180" rx="16" fill="#00D9C0"/>
+    <text x="1000" y="272" font-size="24" font-weight="700" fill="#0B1026">Compute Teal</text>
+    <text x="1000" y="302" font-size="18" fill="#6B7280">#00D9C0</text>
+
+    <!-- Gold -->
+    <rect x="1192" y="50" width="170" height="180" rx="16" fill="#FFC53D"/>
+    <text x="1192" y="272" font-size="24" font-weight="700" fill="#0B1026">Cash Gold</text>
+    <text x="1192" y="302" font-size="18" fill="#6B7280">#FFC53D</text>
+
+    <!-- Muted -->
+    <rect x="1384" y="50" width="170" height="180" rx="16" fill="#9CA3AF"/>
+    <text x="1384" y="272" font-size="24" font-weight="700" fill="#0B1026">Text Muted</text>
+    <text x="1384" y="302" font-size="18" fill="#6B7280">#9CA3AF</text>
+  </g>
+</svg>
